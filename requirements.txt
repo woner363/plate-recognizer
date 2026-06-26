@@ -1,0 +1,9 @@
+# 必需
+opencv-python>=4.8
+Pillow>=10.0
+
+# 中文车牌识别（推荐，优先使用）
+hyperlpr3>=0.1.2; platform_system != "Windows"
+
+# 回退方案：通用 OCR
+easyocr>=1.7
